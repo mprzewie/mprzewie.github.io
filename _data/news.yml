@@ -7,6 +7,12 @@
 # - `home: false` keeps an item on /news but off the homepage.
 #   The homepage shows the newest `home_news_count` items (set in _config.yml).
 
+- date: 2026-12-09
+  text: >-
+    I defended my PhD thesis,
+    [Data-Efficient Representation Learning and Adaptation](https://ruj.uj.edu.pl/server/api/core/bitstreams/49acf121-2a2e-43e5-b4b5-63175a992873/content),
+    at the Jagiellonian University, with distinction.
+
 - date: 2026-11-13
   text: >-
     [SpaRRTa](https://sparrta.gmum.net/), our benchmark for spatial reasoning in visual

@@ -46,9 +46,8 @@ bio: |
   The long-term goal is world models that understand their surroundings well enough to
   predict how they change.
 
-  I've also spent four years as an ML engineer, shipping production computer vision for
-  retail. I've submitted my PhD thesis at the Jagiellonian University and will defend it
-  in December 2026.
+  I hold a PhD in Computer Science from the Jagiellonian University, with distinction, and
+  have spent four years as an ML engineer shipping production computer vision for retail.
 
 # Research theme cards under the bio, left to right. `papers` lists paper ids from
 # papers.yml: featured papers link to their card, others to the paper itself.
